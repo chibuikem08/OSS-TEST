@@ -1,0 +1,22 @@
+[
+    {"Firstname": "Chidinma", "Lastname": "Okafor", "Student ID": "001"},
+    {"Firstname": "Emeka", "Lastname": "Nwosu", "Student ID": "002"},
+    {"Firstname": "Amaka", "Lastname": "Eze", "Student ID": "003"},
+    {"Firstname": "Tunde", "Lastname": "Bakare", "Student ID": "004"},
+    {"Firstname": "Ngozi", "Lastname": "Adeyemi", "Student ID": "005"},
+    {"Firstname": "Ifeanyi", "Lastname": "Obi", "Student ID": "006"},
+    {"Firstname": "Funmilayo", "Lastname": "Adebayo", "Student ID": "007"},
+    {"Firstname": "Chukwudi", "Lastname": "Eze", "Student ID": "008"},
+    {"Firstname": "Aisha", "Lastname": "Bello", "Student ID": "009"},
+    {"Firstname": "Oluwaseun", "Lastname": "Ogundimu", "Student ID": "010"},
+    {"Firstname": "Blessing", "Lastname": "Okonkwo", "Student ID": "011"},
+    {"Firstname": "Yusuf", "Lastname": "Ibrahim", "Student ID": "012"},
+    {"Firstname": "Chiamaka", "Lastname": "Nnamdi", "Student ID": "013"},
+    {"Firstname": "Kelechi", "Lastname": "Uche", "Student ID": "014"},
+    {"Firstname": "Folasade", "Lastname": "Akintola", "Student ID": "015"},
+    {"Firstname": "Obinna", "Lastname": "Chukwu", "Student ID": "016"},
+    {"Firstname": "Zainab", "Lastname": "Mohammed", "Student ID": "017"},
+    {"Firstname": "Adaeze", "Lastname": "Okeke", "Student ID": "018"},
+    {"Firstname": "Babatunde", "Lastname": "Fashola", "Student ID": "019"},
+    {"Firstname": "Ifeoma", "Lastname": "Anyanwu", "Student ID": "020"}
+]
